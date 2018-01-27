@@ -1,4 +1,24 @@
-# Projetos MDS/GPP:
+# Projetos MDS/EP:
+## 2018.1 Uso de conceitos de Data Science
+
+<p align="justify"> A disciplina MDS/GPP terá tema único: Data Science. Os temas serão avaliados/apresentados na segunda aula do semestre para aprovação do projeto.</p> 
+
+As áreas de interesse são:
+
+* Saúde
+* Cultura
+
+Temas sugeridos:
+
+- [ ] Falko BI - Sistema de BI para avaliar/acompanhar projetos de software livre (métricas/indicadores/sistema de recomendação). Fonte de dados: Github.
+
+- [ ] Gestão de Leitos BI - Sistema de BI para analisar/acompanhar/gerir leitos em hospitais  públicos. Fonte de dados: Dados da secretaria de saúde do DF
+
+- [ ] 
+
+- [ ] Dengue BI - monitoramento dos casos de dengue (por localidade), mapa histórico da evolução/avanço da dengue. Sistema de predição de epidemias a partir de dados climáticos em tempo real. Dados: banco histórico de casos confirmados de dengue no brasil/brasília, banco histórico dos dados climáticos. Obs: o algoritmo de predição será disponibilizado.
+
+- [ ] 
 
 ## 2017.2 Uso de conceitos de Data Science
 
