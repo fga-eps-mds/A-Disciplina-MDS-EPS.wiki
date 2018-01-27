@@ -23,7 +23,7 @@ Temas sugeridos:
 
 - [ ] "Jogo" para reabilitação motora de pacientes com AVC. Protótipo disponível, algoritmos implementados em Python (boa implementação), documentação técnica disponível (requisitos bem definidos). Unity3D, python, processamento real-time/paralelo. Coach experiente nas tecnologias.
 
-- [ ] Down System - plataforma para gestão de pacientes infantis (pediátrico) com sindrome de down. Escopo a ser definido.
+- [ ] Dr. Down - plataforma para gestão de pacientes infantis (pediátrico) com sindrome de down. Escopo a ser definido.
 
 - [ ] Cidades Inteligentes - escopo a ser definido
 
