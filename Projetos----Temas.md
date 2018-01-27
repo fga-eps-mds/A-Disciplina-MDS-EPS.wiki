@@ -18,7 +18,7 @@ Temas sugeridos:
 
 - [ ] Dengue BI - monitoramento dos casos de dengue (por localidade), mapa histórico da evolução/avanço da dengue. Sistema de predição de epidemias a partir de dados climáticos em tempo real. Dados: banco histórico de casos confirmados de dengue no brasil/brasília, banco histórico dos dados climáticos. Obs: o algoritmo de predição será disponibilizado.
 
-- [ x ] App AGR BI- app (nativo e híbrido) BI para análise/monitoramento de indicadores da saúde pública regional (DF)
+- [x] App AGR BI- app (nativo e híbrido) BI para análise/monitoramento de indicadores da saúde pública regional (DF)
 
 ## 2017.2 Uso de conceitos de Data Science
 
