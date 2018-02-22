@@ -19,9 +19,9 @@ Temas sugeridos:
 
 - [ ] Dengue BI - monitoramento dos casos de dengue (por localidade), mapa histórico da evolução/avanço da dengue. Sistema de predição de epidemias a partir de dados climáticos em tempo real. Dados: banco histórico de casos confirmados de dengue no brasil/brasília, banco histórico dos dados climáticos. Obs: o algoritmo de predição será disponibilizado.
 
-- [x] App AGR BI- app (2 grupos: dev nativo e híbrido) BI para análise/monitoramento de indicadores da saúde pública regional (DF). Objetivo: realizar benchmark do desempenho de app nativos vs hibrido no acesso aos recursos de hardware.
+- [ ] App AGR BI- app (2 grupos: dev nativo e híbrido) BI para análise/monitoramento de indicadores da saúde pública regional (DF). Objetivo: realizar benchmark do desempenho de app nativos vs hibrido no acesso aos recursos de hardware.
 
-- [ ] "Jogo" para reabilitação motora de pacientes com AVC. Protótipo disponível, algoritmos implementados em Python (boa implementação), documentação técnica disponível (requisitos bem definidos). Unity3D, python, processamento real-time/paralelo. Coach experiente nas tecnologias.
+- [x] "Jogo" para reabilitação motora de pacientes com AVC. Protótipo disponível, algoritmos implementados em Python (boa implementação), documentação técnica disponível (requisitos bem definidos). Unity3D, python, processamento real-time/paralelo. Coach experiente nas tecnologias.
 
 - [ ] Dr. Down - plataforma para gestão de pacientes infantis (pediátrico) com sindrome de down. Escopo a ser definido.
 
