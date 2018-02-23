@@ -9,7 +9,7 @@ As áreas de interesse são:
 * Cultura
 * Software
 
-Temas sugeridos:
+Temas sugeridos (os times podem sugerir temas, para serem avaliados. soluções mobiles serão privilegiados):
 
 - [ ] Falko BI - Sistema de BI para avaliar/acompanhar projetos de software livre (métricas/indicadores/sistema de recomendação). Fonte de dados: Github.
 
