@@ -25,6 +25,8 @@ Temas sugeridos (os times podem sugerir temas, para serem avaliados. soluções 
 
 - [ ] Dr. Down - plataforma para gestão de pacientes infantis (pediátrico) com sindrome de down. Escopo a ser definido.
 
+- [ ] Aplicativo lei rouanet - salic (projeto com design)
+
 - [ ] Cidades Inteligentes - escopo a ser definido
 
 - [ ] "Serenata de Amor" Lei Rouanet - escopo a ser definido.
