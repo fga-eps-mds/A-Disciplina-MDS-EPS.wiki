@@ -86,3 +86,6 @@ Este comando pode demorar um pouco, e após sua execução, aparecerá um QRCode
 
 **Passo 12**  
 Para utilizar o QRCode e testar seu projeto, instale a aplicação <b><i>EXPO</i></b> (Mais detalhes sobre o EXPO no <a href="https://github.com/fga-gpp-mds/2017.2-MerendaMais#20172---merenda---auxílio-aos-conselheiros-do-conselho-de-alimentação-escolar-cae">README</a> do projeto) em seu aparelho mobile (Android ou IOS) e leia o QRCode, após alguns minutos, seu projeto estará rodando na tela do seu celular e você poderá começar a modificar seu software e ver os resultados simultaneamente.
+
+
+<b>OBS:</b> Na data atual 16/03/2018, o React Native apresentou problemas por conta do **JDK**. Recomenda-se que tenha versão 8 do JDK, onde até o momento funcionou sem problemas durante o uso do React.
