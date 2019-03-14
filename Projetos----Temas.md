@@ -8,6 +8,49 @@ Sistema de adesão à associaçao Atlética
 
 contato: marianaramosdemucio@gmail.com
 
+1 - Chatbot de programacao
+ajudar programadores iniciantes nos exercicios de programação (linguagem python)
+
+2 - Chatbot Lino + novas funcionalidades 
+evoluir o lino para ter as seguintes funcionalidades:
+- horarios de atendimento + agendamento (ou planilhja ou google agenda)
+- intercampi
+
+3 - Chatbot tarefas organizar (mini kanban) -- chatops (usar como ref)
+integração com a API do github
+
+4 - Chatbot gamificado para atividades extra-curriculares do campus 
+lappisconf -- 
+eventos
+
+5 - projeto Nitai  -- ? ?
+
+6 - Plataforma de Jogos versao 2 (aqui dá pra fazer 2 grupos)
+fazer a plataforma de jogos como um github pages com diversas automações (empacotar, ler do repositorio jogos, etc)
+Eduardo -- 
+
+7 - GameBI color pallete
+Hello - 
+
+8 - plugin de qualidade de repositório/comunidade
+Miranda
+
+9 -  Plataforma para executar testes psicologia/neurologia gerar pre-relatórios automatizados
+
+10 -  Software para um simulador no galpão - sugestão de um dos alunos
+ 
+11 - Chatbot do SEI  -- diego dorgam 
+- abrir processo (x)
+
+12 - Controlar NAO por voz (controlar o robô)
+sphinx 
+common voice
+
+13  - chatbot windy notificação
+
+
+14 - open source plug.dj
+spotify 
 
 https://www.mediawiki.org/wiki/MediaWiki
 
