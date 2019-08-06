@@ -10,7 +10,7 @@
 
 * **Dashboard agil** - criar um dashboard para acompanhamento real time de repositórios. Evoluir/usar como referência [https://github.com/chillu/github-dashing](https://github.com/chillu/github-dashing) - _Exclusivo para gruops só MDS_
 
-
+* **Extensão para criar questionarios a partir de markdown**
 
 [https://open-source-ideas.github.io/?page=2](https://open-source-ideas.github.io/?page=2)
 
