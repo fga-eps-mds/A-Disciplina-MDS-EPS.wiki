@@ -6,9 +6,9 @@
 
 * **Sistema de Oferta de Crédito** (Programa LIFT) - criar oferta de crédito que se assemelha a experiência  de cheque especial mas realizado no contexto de contas de pagamento e cartão pré pago. _Cliente/Parceiro: N26_
 
-* **Chatbot Lino** - criar novas funcionalidades para o chatbot lino. Gestão de faltas (checkin) - Exclusivo para gruops só MDS
+* **Chatbot Lino** - criar novas funcionalidades para o chatbot lino. Gestão de faltas (checkin) - _Exclusivo para gruops só MDS_
 
-* **Dashboard agil** - criar um dashboard para acompanhamento real time de repositórios. Evoluir/usar como referência [https://github.com/chillu/github-dashing](https://github.com/chillu/github-dashing) - Exclusivo para gruops só MDS
+* **Dashboard agil** - criar um dashboard para acompanhamento real time de repositórios. Evoluir/usar como referência [https://github.com/chillu/github-dashing](https://github.com/chillu/github-dashing) - _Exclusivo para gruops só MDS_
 
 
 
