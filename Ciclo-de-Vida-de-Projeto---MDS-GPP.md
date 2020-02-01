@@ -5,7 +5,7 @@ chamada:
 [https://docs.google.com/spreadsheets/d/16dx0-SbDHyJVR_APVQ8gAkcCnhs678fopAR1Dith2W0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/16dx0-SbDHyJVR_APVQ8gAkcCnhs678fopAR1Dith2W0/edit?usp=sharing)
 
 ## Semana 1 - Warm up
-###**Objetivo**: Definir Projetos
+### **Objetivo**: Definir Projetos
 * **ENTREGA 1 - Orçamento do projeto**
     * [Template Orçamento](https://docs.google.com/spreadsheets/d/1Pu4GESpqlKA_dHphO6pZkrrCaaSOFbbwOTOqIKLTtWY/edit?usp=sharing)
 * **ENTREGA 2 - Definição Equipe**
