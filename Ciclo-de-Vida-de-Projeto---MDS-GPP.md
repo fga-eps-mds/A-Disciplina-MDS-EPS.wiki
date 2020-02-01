@@ -29,7 +29,7 @@ chamada:
 
 ## Semana 2 - Fase de Iniciação
 
-###**Objetivo**: Definir o Escopo do Projeto
+### **Objetivo**: Definir o Escopo do Projeto
 * **ENTREGA 3 - Definição do Tema**
     * [Atualizar Planilha](https://docs.google.com/spreadsheets/d/1BStvr8DXzdJIosPcJHOZnzmAtOetI5Bh8ZbLAZ1QiT8/edit?usp=sharing)
 * **ENTREGA 4 - EAP - Rascunho**
@@ -63,7 +63,7 @@ chamada:
  * *MDS* - Documento de Visão
 
 ## Semana 3 - Fase de Elaboração
-###**Objetivo**: Definindo a proposta de solução
+### **Objetivo**: Definindo a proposta de solução
  * **ENTREGA 7 - EAP Versão 2**
  * **ENTREGA 8 - Cronograma atividades: horas por atividade alocado para cada membro**
  * **ENTREGA 9 - Documento de Visão**
