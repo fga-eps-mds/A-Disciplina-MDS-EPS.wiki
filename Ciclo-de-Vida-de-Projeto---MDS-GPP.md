@@ -2,7 +2,7 @@
 
 chamada:
 
-[https://docs.google.com/spreadsheets/d/16dx0-SbDHyJVR_APVQ8gAkcCnhs678fopAR1Dith2W0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/16dx0-SbDHyJVR_APVQ8gAkcCnhs678fopAR1Dith2W0/edit?usp=sharing)
+https://docs.google.com/spreadsheets/d/1cD8RY2WY-IIPAbFo52X9wV6rXXgItpxXoLMRN2yXqU8/edit?usp=sharing
 
 ## Semana 1 - Warm up
 ### **Objetivo**: Definir Projetos
