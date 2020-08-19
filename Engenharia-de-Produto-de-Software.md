@@ -1,4 +1,4 @@
-## Bem vindo a GPP
+## Bem vindo a EPS
 
 O plano de Ensino na disciplina pode ser encontrado [aqui](https://github.com/fga-gpp-mds/00-Disciplina/tree/master/PlanosDeEnsino).
 
