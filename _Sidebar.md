@@ -83,3 +83,7 @@
 [Testando AngularJS com Jasmine](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS)
 
 [Teste Automatizado com Selenium IDE](https://github.com/fga-gpp-mds/00-Disciplina/wiki/Teste-Automatizado-com-Selenium-IDE)
+
+[Configurar o SonarCloud para um projeto usando Jest](https://github.com/fga-eps-mds/A-Disciplina-MDS-EPS/wiki/Configurar-o-SonarCloud-para-um-projeto-usando-Jest)
+
+[Configurar o SonarCloud para um projeto usando Pytest](https://github.com/fga-eps-mds/A-Disciplina-MDS-EPS/wiki/Configurar-o-SonarCloud-para-um-projeto-usando-Pytest)
