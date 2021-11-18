@@ -87,3 +87,5 @@
 [Configurar o SonarCloud para um projeto usando Jest](https://github.com/fga-eps-mds/A-Disciplina-MDS-EPS/wiki/Configurar-o-SonarCloud-para-um-projeto-usando-Jest)
 
 [Configurar o SonarCloud para um projeto usando Pytest](https://github.com/fga-eps-mds/A-Disciplina-MDS-EPS/wiki/Configurar-o-SonarCloud-para-um-projeto-usando-Pytest)
+
+[Configurar o SonarCloud para um projeto usando Mocha e Istambul](https://github.com/fga-eps-mds/A-Disciplina-MDS-EPS/wiki/Configurar-o-SonarCloud-para-um-projeto-usando-Mocha-e-Istambul)
