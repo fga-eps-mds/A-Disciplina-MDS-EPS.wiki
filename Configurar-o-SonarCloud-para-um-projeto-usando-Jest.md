@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Revisor |
 |:----:|:------:|:---------:|:-------:|
 | 17/11/2021 | 1.0 | Versão Inicial | Henrique Martins de Messias |
+| 19/11/2021 | 1.1 | Adição do parser | Henrique Martins de Messias |
 
 ## O que será usado
 
@@ -93,15 +94,55 @@ Obs: o <i>secrets.GITHUB_TOKEN</i> é disponibilizado automaticamente pelo GitHu
 
 Os passos importantes desse pipeline são **Executar testes** e **SonarCloud Scan**. O seu projeto pode configurar o pipeline de maneiras diferentes, mas certifique-se que esses dois passos estejam presentes.
 
-## Passo 4 - Extrair métricas
+## Passo 4 - Criar parser de métricas
 
-É possível extrair as métricas do repositório usando a API REST do SonarCloud. Os parâmetros a seguir podem ser úteis na disciplina:
-- **branch** (se você quiser coletar as métricas de uma branch específica)
-- **component** (nome do repositório, o mesmo que você colocou na chave <i>sonar.projectKey</i> no arquivo <i>sonar-project.properties</i>)
-- **metricKeys** (lista com as métricas que deseja coletar)
-- **ps** (tamanho da página, máximo de 500)
+Na raíz do repositório, crie um arquivo chamado `parser.py` com o seguinte conteúdo:
 
-É possível extrair as métricas de teste do repositório usando as flags `--outputFile` e `--json` do Jest.
+```python
+import json
+import requests
+import sys
+import re
+from datetime import datetime
+
+TODAY = datetime.now()
+
+METRICS_SONAR = [
+    # lista de métricas do SonarCloud
+]
+
+BASE_URL = 'https://sonarcloud.io/api/measures/component_tree?component='
+
+if __name__ == '__main__':
+    
+    REPO = sys.argv[1] # REPO name
+
+    # Get metrics from Sonar Cloud
+    response = requests.get(f'{BASE_URL}{REPO}&metricKeys={",".join(METRICS_SONAR)}&ps=500')
+    j = json.loads(response.text)
+
+    path_time =  # caminho para o arquivo
+    with open(path_time, 'r') as f:
+        json_time = json.loads(f.read())
+
+    file_path = f'./{REPO}-{TODAY.strftime("%m-%d-%Y-%H-%M")}.json'
+
+    for component in j['components']:
+        test = 0
+        test_execution_time = 0
+        for result in json_time['testResults']:
+            test += 1
+            test_execution_time += (result['endTime'] - result['startTime'])/1000
+
+        component['measures'].append({ 'metric': 'test', 'value': test })
+        component['measures'].append({ 'metric': 'test_execution_time', 'value': test_execution_time })
+
+    with open(file_path, 'w') as fp:
+        fp.write(json.dumps(j))
+        fp.close()
+```
+
+## Passo 5 - Extrair métricas
 
 Crie um arquivo chamado `.github/workflows/<nome_do_arquivo>.yml` com o seguinte conteúdo:
 
@@ -123,19 +164,15 @@ jobs:
       - name: Executar testes
         run:  jest --coverage --outputFile=test.json --json
 
-      - name: Gerar JSON
-        run: curl -X GET 'https://sonarcloud.io/api/measures/component_tree?component=fga-eps-mds_<nome_do_repositorio>&metricKeys=files,functions,complexity,comment_lines_density,duplicated_lines_density,coverage,ncloc,security_rating,tests,test_success_density,test_execution_time,reliability_rating&ps=500' > sonar.json
+      - name: Coletar métricas
+        run: python parser.py fga-eps-mds_${{ github.event.repository.name }}
       
-      # Aqui fica a critério do grupo como disponibilizar os arquivos
+      # Aqui fica a critério do grupo como disponibilizar o arquivo
       # em uma release
 
-      # Aqui fica a critério do grupo como enviar os arquivos para o
+      # Aqui fica a critério do grupo como enviar o arquivo para o
       # repositório de documentação
 ```
-
-Com a etapa **Executar testes**, é possível coletar as métricas de *tests* (*numTotalTestSuites* no arquivo gerado pelo Jest) e de *test_execution_time* (é preciso calcular a diferença entre *testResults.endTime* e *testResults.startTime*).
-
-Com a etapa **Gerar JSON**, é possível coletar as outras métricas exigidas pela disciplina.
 
 ## Extra - Resolvendo Erro de Automatic Analysis
 
