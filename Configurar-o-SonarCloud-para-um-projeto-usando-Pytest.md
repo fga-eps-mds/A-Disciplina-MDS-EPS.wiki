@@ -7,6 +7,8 @@
 | 17/11/2021 |  1.0   |  Versão Inicial  | Henrique Martins de Messias |
 | 19/11/2021 |  1.1   | Adição do parser | Henrique Martins de Messias |
 | 24/03/2022 |  2.0   | Colhe outras métricas de teste e adiciona o arquivo de métricas no asset da Release automaticamente | Igor Batista Paiva, Renan Cristyan Araujo Pinheiro, Rhuan Carlos Pereira de Queiroz e Thiago Aparecido Lopes Santos |
+| 24/03/2021 |  2.1   | Adiciona tratamento dos arquivos de saída | Rhuan Carlos Pereira de Queiroz |
+
 
 ## O que será usado
 
@@ -89,7 +91,10 @@ jobs:
       - name: Instalar Pytest-cov
         run: pip install pytest-cov
       - name: Executar testes
-        run: pytest --cov=src --cov-report=xml --junitxml=junittest.xml # 
+        run: pytest --cov=src --cov-report=xml --junitxml=junittest.xml
+      - name: fix code coverage paths
+        run: |
+          sed -i 's/\/home\/runner\/work\/<nome_do_repo>\/<nome_do_repo>\//\/github\/workspace\//g' coverage.x
       - name: SonarCloud Scan
         uses: sonarsource/sonarcloud-github-action@master
         env:
@@ -98,6 +103,8 @@ jobs:
 ```
 
 Obs: o <i>secrets.GITHUB_TOKEN</i> é disponibilizado automaticamente pelo GitHub.
+
+Obs2: no lugar de `<nome_do_repo>` deve ser colocado o nome do repo em questão sem os parênteses angulares.
 
 Os passos importantes desse pipeline são **Executar testes** e **SonarCloud Scan**. O seu projeto pode configurar o pipeline de maneiras diferentes, mas certifique-se que esses dois passos estejam presentes.
 
